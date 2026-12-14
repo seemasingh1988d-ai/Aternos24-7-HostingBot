@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "YourBotUsername",
+    "username": "Mr_Killer_bott",
     "password": "",
     "type": "offline"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "MrKillerSmp.aternos.me",
+    "port": 57546,
     "version": "",
     "try-creative": false
   },
